@@ -39,17 +39,17 @@
 
 ##  Projects
 
-###  [Portfolio Website](https://github.com/skiaz-p/portfolio)
-> My personal portfolio — currently in development.
+###  [Creation of our own game (TAKL)]
+> Smash bros like game — currently in development (i will share the link when the game is finished).
 
 ###  [Recreation of the game "UNO"](https://github.com/hexelll/SAE4)
-> Total recreation of the hit game UNO while adding custom decks, rules and more - currently in development.
+> Total recreation of the hit game UNO while adding custom decks, rules and more.
+
 
 ---
 ##  Find me
 www.linkedin.com/in/luc-casassus-latrille-20962433a
-
- lcasalat@gmail.com
+lcasalat@gmail.com
 ---
 
 
