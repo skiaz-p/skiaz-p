@@ -6,9 +6,9 @@
  
 ## About me
  
--  Currently in my **2nd year of integrated preparatory cycle** at **ISANUM**
--  Working on **my own portfolio website**
--  Learning **C++**, **C#** — and always going deeper into **Web** & **Android development**
+-  Currently in my **1st year** at **ISANUM** engineering school 
+-  Working on **a multiplayer game**
+-  Learning **C++**, **C#** — and always going deeper into **Web**, **Android development** & **networks administration**
 -  Ask me about **Java, C, Android, or even the process of making an app**
 -  Based in **France** 
 
@@ -42,7 +42,7 @@
 ###  [Creation of our own game (TAKL)]
 > Smash bros like game — currently in development (i will share the link when the game is finished).
 
-###  [Recreation of the game "UNO"](https://github.com/hexelll/SAE4)
+[![SAE4 - UNO Recreation](https://svg.bookmark.style/api?url=https://github.com/hexelll/SAE4&mode=light&style=horizontal)](https://github.com/hexelll/SAE4)
 > Total recreation of the hit game UNO while adding custom decks, rules and more.
 
 
