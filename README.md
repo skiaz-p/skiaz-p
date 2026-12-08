@@ -39,11 +39,23 @@
 
 ##  Projects
 
-###  [Creation of our own game (TAKL)]
+### [Creation of our own game (TAKL)]  W.I.P
 > Smash bros like game — currently in development (i will share the link when the game is finished).
 
-[![SAE4 - UNO Recreation](https://svg.bookmark.style/api?url=https://github.com/hexelll/SAE4&mode=light&style=horizontal)](https://github.com/hexelll/SAE4)
+<div style="height: 1px; background: linear-gradient(to right, transparent, #24292e, transparent); margin: 20px 0;"></div>
+
+[![SAE4 - UNO Recreation](https://svg.bookmark.style/api?url=https://github.com/hexelll/SAE4&mode=light&style=vertical)](https://github.com/hexelll/SAE4)
 > Total recreation of the hit game UNO while adding custom decks, rules and more.
+
+<div style="height: 1px; background: linear-gradient(to right, transparent, #24292e, transparent); margin: 20px 0;"></div>
+
+[![TextEditor](https://svg.bookmark.style/api?url=https://github.com/skiaz-p/textEditor&mode=light&style=vertical)](https://github.com/skiaz-p/textEditor)
+> Recreation of a terminal text editor (W.I.P)
+
+<div style="height: 1px; background: linear-gradient(to right, transparent, #24292e, transparent); margin: 20px 0;"></div>
+
+[![myShell](https://svg.bookmark.style/api?url=https://github.com/skiaz-p/myShell&mode=light&style=vertical)](https://github.com/skiaz-p/myShell)
+> Recreation on a rudimentary shell in C
 
 
 ---
